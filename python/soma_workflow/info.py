@@ -1,6 +1,6 @@
 version_major = 6
 version_minor = 0
-version_micro = 13
+version_micro = 14
 version_extra = ''
 
 # Format expected by setup.py and doc/source/conf.py: string of form "X.Y.Z"
@@ -15,11 +15,9 @@ CLASSIFIERS = ['Development Status :: 5 - Production/Stable',
                'Intended Audience :: Science/Research',
                'Intended Audience :: Education',
                'Operating System :: OS Independent',
-               "Programming Language :: Python :: 3.6",
-               "Programming Language :: Python :: 3.7",
-               "Programming Language :: Python :: 3.8",
-               "Programming Language :: Python :: 3.9",
                "Programming Language :: Python :: 3.10",
+               "Programming Language :: Python :: 3.11",
+               "Programming Language :: Python :: 3.12",
                "Programming Language :: Python :: 3 :: Only",
                'Topic :: Scientific/Engineering',
                'Topic :: Utilities',
